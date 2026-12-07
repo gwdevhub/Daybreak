@@ -9,7 +9,7 @@
     <PackageVersion Include="FluentAssertions" Version="8.11.0" />
     <PackageVersion Include="HtmlAgilityPack" Version="1.13.1" />
     <PackageVersion Include="ini-parser-netstandard" Version="2.5.3" />
-    <PackageVersion Include="MegaApiClient" Version="1.10.5" />
+    <PackageVersion Include="MegaApiClient" Version="1.11.0" />
     <PackageVersion Include="MemoryPack" Version="1.22.0" />
     <PackageVersion Include="MemoryPack.Generator" Version="1.22.0" />
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
